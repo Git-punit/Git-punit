@@ -159,4 +159,3 @@ I build **full-stack web apps** end to end: the UI, the API, the database and th
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:312e81,100:0d1117&height=110&section=footer" width="100%" alt=""/>
 <p><b>Have a project or a role in mind? <a href="mailto:workwithpunit247@gmail.com">Let's talk.</a></b></p>
 </div>
-# Git-punit
